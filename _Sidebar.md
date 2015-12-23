@@ -13,3 +13,4 @@
   1. [GAML Editor](G__GamlEditor)
   2. [Validation of Models](G__ValidationOfModels)
   3. [Graphical Editor](G__GraphicalEditor)
+  4. [Manual Editor](G__EditingModels/Manual__GraphicalEditor)
