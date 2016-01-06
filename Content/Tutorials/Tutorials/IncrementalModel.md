@@ -32,7 +32,7 @@ We made the following modeling choice:
 
 This tutorial is composed of 7 steps corresponding to 7 models. For each step we present its purpose, an explicit formulation and the corresponding GAML code.
 
-  1. [Simple SI Model](https://github.com/gama-platform/gama/wiki/Content\Tutorials\Tutorials\IncrementalModel\IncrementalModel_step1.md)
+  1. [Simple SI Model](https://github.com/gama-platform/gama/wiki/Content/Tutorials/Tutorials/IncrementalModel/IncrementalModel_step1.md)
   1. [Charts](https://github.com/gama-platform/gama/wiki/Content\Tutorials\Tutorials\IncrementalModel\IncrementalModel_step2.md)
   1. [Integration of GIS Data](https://github.com/gama-platform/gama/wiki/Content\Tutorials\Tutorials\IncrementalModel\IncrementalModel_step3.md)
   1. [Movement on Graph](https://github.com/gama-platform/gama/wiki/Content\Tutorials\Tutorials\IncrementalModel\IncrementalModel_step4.md)
