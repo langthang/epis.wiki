@@ -9,7 +9,7 @@ All the models that you edit or run using GAMA are accessible from a central loc
 
 * [Navigating in the Workspace](#navigating-in-the-workspace)
 	* [The Different Categories of Models](#the-different-categories-of-models)
-		* [Models library]
+		* [Models librarys](#models-library)
 		* [User models](#user-models)
 	* [Moving Models Around](#moving-models-around)
 	* [Closing and Deleting Projects](#closing-and-deleting-projects)
