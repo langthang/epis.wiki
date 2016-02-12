@@ -4,7 +4,7 @@
 <a href='http://www.youtube.com/watch?feature=player_embedded&v=6m_-UY8UBuk' target='_blank'><img src='http://img.youtube.com/vi/6m_-UY8UBuk/0.jpg'/></a> | <a href='http://www.youtube.com/watch?feature=player_embedded&v=ycbeYxV2B7M' target='_blank'><img src='http://img.youtube.com/vi/ycbeYxV2B7M/0.jpg' /></a>
 ---:|:---
 
-:-------:|:----:
+:----:|:----:
 ![](http://www.keenthemes.com/preview/conquer/assets/plugins/jcrop/demos/demo_files/image1.jpg)  |  ![](http://www.online-image-editor.com//styles/2014/images/example_image.png)
 
 
